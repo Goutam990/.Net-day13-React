@@ -1,5 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
+import  Header from './components/Header';  // import the header component.
 
 function App() {
   return (
@@ -8,6 +9,9 @@ function App() {
         <img src={logo} className="App-logo" alt="logo" />
         <p>
           Edit <code>src/App.js</code> and save to reload.
+          <h1> Here header should be rendered</h1>
+          <Header/>  {/*here header component is loaded.*/}
+
         </p>
         <a
           className="App-link"
